@@ -1,0 +1,33 @@
+# Refreshes PvPoke data every Monday and commits it.
+# The host (Vercel / Netlify) rebuilds the site automatically when the commit lands.
+name: Update PvPoke data
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Refresh PvPoke data
+        run: npm run data
+      - run: npm test
+      - run: npm run build
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data public/PVPOKE_LICENSE.txt
+          git diff --cached --quiet || git commit -m "Update PvPoke data"
+          git push

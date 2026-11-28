@@ -1,0 +1,173 @@
+[
+ {
+  "key": "all-1500",
+  "cup": "all",
+  "cp": 1500,
+  "title": "Great League",
+  "group": "main",
+  "rules": [
+   "Pokémon must be at or below 1,500 CP."
+  ]
+ },
+ {
+  "key": "all-2500",
+  "cup": "all",
+  "cp": 2500,
+  "title": "Ultra League",
+  "group": "main",
+  "rules": [
+   "Pokémon must be at or below 2,500 CP."
+  ]
+ },
+ {
+  "key": "all-10000",
+  "cup": "all",
+  "cp": 10000,
+  "title": "Master League",
+  "group": "main",
+  "rules": [
+   "No CP limit."
+  ]
+ },
+ {
+  "key": "mega-1500",
+  "cup": "mega",
+  "cp": 1500,
+  "title": "Mega Great League",
+  "group": "cup",
+  "rules": [
+   "Pokemon must be at or below 1,500 CP to enter.",
+   "Mega Evolutions are eligible."
+  ]
+ },
+ {
+  "key": "mega-2500",
+  "cup": "mega",
+  "cp": 2500,
+  "title": "Mega Ultra League",
+  "group": "cup",
+  "rules": [
+   "Pokemon must be at or below 2,500 CP to enter.",
+   "Mega Evolutions are eligible."
+  ]
+ },
+ {
+  "key": "mega-10000",
+  "cup": "mega",
+  "cp": 10000,
+  "title": "Mega Master League",
+  "group": "cup",
+  "rules": [
+   "No CP limit.",
+   "Mega Evolutions are eligible."
+  ]
+ },
+ {
+  "key": "laic2027gbl-1500",
+  "cup": "laic2027gbl",
+  "cp": 1500,
+  "title": "LAIC 2027 Cup (GBL)",
+  "group": "cup",
+  "rules": [
+   "Pokemon must be at or below 1,500 CP to enter.",
+   "Fire-, Dark-, Steel-, and Fairy-type Pokémon are not eligible.",
+   "Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.",
+   "Mega-Evolved Pokémon are not eligible for the GO Battle League version of this Cup. However, Mega-Evolved Pokémon will be eligible for the Pokémon Latin America International Championships 2026 in-person competition.",
+   "Prohibited Pokemon: Altaria, Annihilape, Araquanid, Chansey, Clodsire, Corsola (Galarian), Dusclops, Furret, Jellicent, Kingdra, Medicham, Oranguru, Snorlax, Wobbuffet, Mega Sableye."
+  ]
+ },
+ {
+  "key": "laic2027-1500",
+  "cup": "laic2027",
+  "cp": 1500,
+  "title": "LAIC 2027 Championship Series Cup",
+  "group": "cup",
+  "rules": [
+   "Pokemon must be at or below 1,500 CP to enter.",
+   "Allowed Types: All besides those explicitly prohibited.",
+   "Allowed Categories: Shadow Pokemon, Mega Evolution and Primal Reversion Pokemon. All Mega Evolution Pokémon are eligible even if they would otherwise be prohibited by a species, typing, or category.",
+   "Prohibited Types: Dark, Fairy, Fire, Steel.",
+   "Prohibited Categories: Legendary, Mythical, Ultra Beasts.",
+   "Prohibited Pokemon: Altaria, Annihilape, Araquanid, Chansey, Clodsire, Corsola (Galarian), Dusclops, Furret, Jellicent, Kingdra, Medicham, Oranguru, Snorlax, Wobbuffet, Mega Sableye."
+  ]
+ },
+ {
+  "key": "spectral-1500",
+  "cup": "spectral",
+  "cp": 1500,
+  "title": "Battle Frontier (Spectral)",
+  "group": "cup",
+  "rules": [
+   "Pokémon must be at or below 1,500 CP.",
+   "Allowed types: Bug, Ghost, Ice, Poison, Psychic.",
+   "Not allowed: Shadow, Mega, Legendary, Mythical, Ultra Beast Pokémon.",
+   "Banned types: Dark, Normal, Rock, Steel.",
+   "Banned Pokémon: Annihilape, Araquanid, Armarouge, Clodsire, Corsola (Galarian), Dusclops, Dusknoir, Frillish, Golett, Golurk, Jellicent, Lapras, Marowak (Alolan), Mimikyu, Sealeo, Spidops, Toxapex, Toxtricity, Typhlosion (Hisuian), Walrein."
+  ]
+ },
+ {
+  "key": "cauldron-2500",
+  "cup": "cauldron",
+  "cp": 2500,
+  "title": "Battle Frontier (Cauldron)",
+  "group": "cup",
+  "rules": [
+   "Pokémon must be at or below 2,500 CP.",
+   "Allowed types: Bug, Dark, Fairy, Ghost, Poison.",
+   "Also allowed: Blaziken, Camerupt, Charizard, Delphox, Greedent, Ninetales, Rapidash, Reshiram, Samurott, Seaking, Sandslash, Talonflame, Turtonator, Typhlosion, Ursaluna.",
+   "Banned Pokémon: Crustle, Forretress, Greninja (Mega), Guzzlord, Kingambit, Mawile (Mega), Mimikyu, Nidoqueen, Tentacruel, Tinkaton."
+  ]
+ },
+ {
+  "key": "battlefrontiermaster-10000",
+  "cup": "battlefrontiermaster",
+  "cp": 10000,
+  "title": "Battle Frontier (Master)",
+  "group": "cup",
+  "rules": [
+   "No CP limit.",
+   "Banned Pokémon: Rayquaza (Mega), Heracross (Mega), Delphox (Mega), Dragonite (Mega), Tyranitar (Mega), Salamence (Mega), Garchomp (Mega), Mewtwo (Mega Y), Mewtwo (Mega X), Gyarados (Mega), Greninja (Mega), Chesnaught (Mega), Charizard (Mega Y), Swampert (Mega), Latios (Mega), Latias (Mega), Gallade (Mega), Gengar (Mega), Aggron (Mega), Kyogre, Xerneas, Yveltal, Palkia (Origin), Ursaluna, Marshadow, Lugia, Kyurem (White), Groudon, Reshiram, Lunala, Zacian (Crowned Sword), Eternatus, Palkia, Necrozma (Dawn Wings), Metagross, Zamazenta (Crowned Shield), Zygarde (Complete Forme), Dialga (Origin), Landorus (Therian), Keldeo (Resolute), Keldeo (Ordinary)."
+  ]
+ },
+ {
+  "key": "trail-1500",
+  "cup": "trail",
+  "cp": 1500,
+  "title": "Devon Trail Cup",
+  "group": "cup",
+  "rules": [
+   "Pokémon must be at or below 1,500 CP.",
+   "Only these Pokémon are allowed: Aerodactyl, Aggron, Aipom, Annihilape, Araquanid, Arbok, Arcanine, Ariados, Aromatisse, Audino, Avalugg (Hisuian), Barraskewda, Beedrill, Bewear, Blastoise, Blaziken, Bombirdier, Bruxish, Centiskorch, Cetoddle, Charizard, Chesnaught, Clefable, Cofagrigus, Comfey, Corviknight, Cradily, Cresselia, Crobat, Croconaw, Dachsbun, Delphox, Deoxys (Defense), Dodrio, Doublade, Drapion, Drilbur (Shadow), Dubwool, Dudunsparce, Dunsparce, Electabuzz (Shadow), Electivire, Emboar, Excadrill, Farfetch'd, Feraligatr, Flamigo, Florges, Flygon, Forretress, Furfrou, Gallade, Galvantula, Garchomp, Gastrodon, Genesect, Gengar, Girafarig, Giratina (Altered) (Shadow), Gliscor, Golbat, Grafaiai, Greninja, Grimmsnarl, Gurdurr, Gyarados, Haunter, Hawlucha, Heatran (Shadow), Hippopotas, Hippowdon, Hitmonlee, Honchkrow, Houndoom, Houndstone, Hydreigon, Illumise, Incineroar, Jirachi, Kangaskhan, Kingambit, Klefki, Lickilicky, Lickitung, Lileep, Lokix, Lopunny, Lucario, Lugia, Magnemite, Magneton, Magnezone, Mamoswine, Mandibuzz, Maushold, Mawile, Melmetal, Mienfoo, Mienshao, Mightyena, Miltank, Misdreavus, Mismagius, Morgrem, Muk, Muk (Alolan), Munchlax, Nidoking, Nidoqueen, Nidorina, Oinkologne, Oinkologne (Female), Orthworm, Overqwil, Pawmot, Pawniard, Perrserker, Persian, Persian (Alolan), Pidgeot, Piloswine, Primarina, Probopass, Quaquaval, Qwilfish (Hisuian), Raichu, Raichu (Alolan), Rapidash, Rillaboom, Salamence, Salazzle, Samurott (Hisuian), Sawk, Shiinotic, Skarmory, Sliggoo, Slurpuff, Snorlax, Spidops, Swalot, Sylveon, Tapu Fini, Tauros (Aqua), Teddiursa, Throh, Togetic, Toxapex, Toxtricity, Tyranitar (Shadow), Umbreon, Ursaluna, Venomoth, Victreebel, Vigoroth, Volbeat, Wailmer, Wartortle, Weezing, Whimsicott, Wobbuffet, Wormadam (Sandy), Wormadam (Trash), Zapdos, Zapdos (Galarian), Zebstrika, Zeraora, Zoroark (Hisuian), Zweilous.",
+   "Not allowed: Mega Pokémon."
+  ]
+ },
+ {
+  "key": "fable-1500",
+  "cup": "fable",
+  "cp": 1500,
+  "title": "Devon Fable Cup",
+  "group": "cup",
+  "rules": [
+   "Pokémon must be at or below 1,500 CP.",
+   "Allowed types: Fairy, Ghost, Grass, Water.",
+   "Also allowed: Cetitan, Dustox, Flamigo, Glalie, Orbeetle, Piloswine, Qwilfish, Qwilfish (Hisuian), Venomoth.",
+   "Not allowed: Mega Pokémon.",
+   "Banned types: Dark, Fire, Flying, Poison, Steel.",
+   "Banned Pokémon: Abomasnow, Araquanid, Carbink, Clefable, Corsola (Galarian), Dusclops, Gourgeist (Average), Gourgeist (Large), Gourgeist (Small), Gourgeist (Super), Lanturn, Mimikyu, Ninetales (Alolan), Swadloon, Wigglytuff."
+  ]
+ },
+ {
+  "key": "gymbreakers-1500",
+  "cup": "gymbreakers",
+  "cp": 1500,
+  "title": "Gymbreakers Invitational Season 7",
+  "group": "cup",
+  "rules": [
+   "Pokémon must be at or below 1,500 CP.",
+   "Allowed types: Dark, Fairy, Flying, Ice, Normal, Water.",
+   "Also allowed: Rillaboom, Clodsire, Dusclops, Swalot.",
+   "Not allowed: Shadow, Mega Pokémon.",
+   "Banned Pokémon: Empoleon, Corviknight, Tinkaton, Tinkatuff, Mawile, Mimikyu, Cramorant, Carbink, Morpeko (Full Belly)."
+  ]
+ }
+]

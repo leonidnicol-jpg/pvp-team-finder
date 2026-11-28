@@ -2,7 +2,7 @@
 
 A static website that recommends three Pokémon GO PvP teams for a chosen league:
 
-1. **Your best team**: only Pokémon the user owns, plus their evolutions. IVs are optional.
+1. **Your best team**: only Pokémon the user owns, exactly as entered (not evolved). IVs are optional.
 2. **Best upgrade**: the user's Pokémon plus up to 1 or 2 new ones (the user picks; saved in the
    browser), and a list of the best single additions.
 3. **Catch it now**: built from current wild spawns and their evolutions, with no Elite TM moves.
@@ -74,8 +74,8 @@ ranked Pokémon. Every other team is scored relative to it.
 - **Penalty**: up to −20 when 2+ members share a weakness to a common attacking type and nobody
   resists it.
 
-Team rules: no duplicate species, and one owned Pokémon fills at most one slot (one Eevee can't be
-both Umbreon and Sylveon).
+Team rules: no duplicate species. Owned Pokémon are used exactly as entered (never auto-evolved);
+only the "Catch it now" team suggests evolving fresh catches.
 
 PvPoke publishes only each Pokémon's 5 best and 5 worst matchups. Other matchups are estimated
 from type effectiveness and the score gap. Ratings are estimates, not battle simulations.

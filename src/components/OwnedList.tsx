@@ -17,8 +17,8 @@ interface Props {
 
 const MAX_SUGGESTIONS = 8;
 const EXAMPLE: OwnedEntry[] = [
-  { uid: "ex1", id: "marill", ivs: [0, 15, 15] },
-  { uid: "ex2", id: "meditite" },
+  { uid: "ex1", id: "azumarill", ivs: [0, 15, 15] },
+  { uid: "ex2", id: "medicham" },
   { uid: "ex3", id: "skarmory" },
   { uid: "ex4", id: "lanturn" },
   { uid: "ex5", id: "swampert" },
@@ -48,7 +48,7 @@ function StatusLine({ entry, best, leagueTitle }: { entry: OwnedEntry; best: Can
   if (best === null) {
     return <span className="owned-status off">Not ranked in {leagueTitle} (not allowed or too weak)</span>;
   }
-  const parts = [best.id !== entry.id ? `Evolves into ${best.name} (#${best.rank})` : `Ranked #${best.rank}`];
+  const parts = [`Ranked #${best.rank}`];
   if (best.ivPct !== undefined) parts.push(`IVs ${best.ivPct}% of best`);
   return <span className="owned-status on">{parts.join(" · ")}</span>;
 }
@@ -145,8 +145,7 @@ export function OwnedList({ data, owned, onChange, status, leagueTitle }: Props)
         )}
       </div>
       <p className="muted small">
-        IVs are optional (Attack / Defense / HP, 0–15) but make scores more accurate. Evolutions are considered
-        automatically.
+        IVs are optional (Attack / Defense / HP, 0–15) but make scores more accurate.
       </p>
 
       {owned.length === 0 ? (

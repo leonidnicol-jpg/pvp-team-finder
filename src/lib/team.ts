@@ -207,19 +207,12 @@ export function descendants(data: GameData, id: string): string[] {
   return out;
 }
 
-/** Candidates for each owned Pokémon: itself plus anything it can evolve into. */
+/** Candidates for each owned Pokémon, exactly as entered (we don't evolve them for the user). */
 export function ownedCandidates(ctx: LeagueContext, owned: OwnedEntry[]): Candidate[] {
   const out: Candidate[] = [];
   for (const o of owned) {
-    const fromName = ctx.data.pokemonById.get(o.id)?.name ?? o.id;
-    for (const target of [o.id, ...descendants(ctx.data, o.id)]) {
-      const c = makeCandidate(ctx, target, "owned", {
-        ivs: o.ivs,
-        ownedUid: o.uid,
-        evolveFrom: target === o.id ? undefined : fromName,
-      });
-      if (c) out.push(c);
-    }
+    const c = makeCandidate(ctx, o.id, "owned", { ivs: o.ivs, ownedUid: o.uid });
+    if (c) out.push(c);
   }
   return out;
 }

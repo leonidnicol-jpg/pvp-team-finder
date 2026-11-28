@@ -38,7 +38,7 @@ function compute(
   const ctx = makeContext(data, league, rankings);
   const ownedPool = ownedCandidates(ctx, owned);
 
-  // Best use of each owned Pokémon in this league (itself or an evolution).
+  // How each owned Pokémon does in this league (null = not ranked).
   const status: Record<string, Candidate | null> = {};
   for (const o of owned) status[o.uid] = null;
   for (const c of ownedPool) {
@@ -324,7 +324,7 @@ export default function App() {
                     icon="bag"
                     tone="mine"
                     title="Your best team"
-                    subtitle="Only Pokémon you own, plus anything they can evolve into."
+                    subtitle="Only the Pokémon you own, exactly as you added them."
                     team={ready.mine}
                     data={data}
                     missingSlot="Add more Pokémon to fill this slot"
@@ -451,7 +451,10 @@ export default function App() {
               .
             </p>
           )}
-          <p>Your Pokémon list is saved only in this browser. Nothing is sent to a server.</p>
+          <p>
+            Your Pokémon list is saved only in this browser and is never sent anywhere. The site counts visits
+            anonymously with Vercel Analytics (no cookies).
+          </p>
           <p>
             Unofficial fan site. Not affiliated with, endorsed by, or connected to Niantic, Nintendo, The Pokémon
             Company, Game Freak, or PvPoke. Pokémon and Pokémon GO are trademarks of their respective owners.

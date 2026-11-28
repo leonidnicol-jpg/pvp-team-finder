@@ -21,21 +21,20 @@ describe("team building (Great League)", () => {
     expect(rateTeam(ctx, t.members).rating).toBe(t.rating);
   });
 
-  test("owned Pokémon include their evolutions with the same IVs", () => {
-    const c = ownedCandidates(ctx, [{ uid: "a", id: "marill", ivs: [0, 15, 15] }]);
+  test("owned Pokémon are used exactly as entered (never auto-evolved)", () => {
+    const c = ownedCandidates(ctx, [
+      { uid: "p", id: "primeape" }, { uid: "m", id: "marill" }, { uid: "a", id: "azumarill", ivs: [0, 15, 15] },
+    ]);
+    for (const x of c) expect(["primeape", "marill", "azumarill"]).toContain(x.id);
+    expect(c.some((x) => x.id === "annihilape")).toBe(false);
     const azu = c.find((x) => x.id === "azumarill");
-    expect(azu?.evolveFrom).toBe("Marill");
     expect(azu?.ivs).toEqual([0, 15, 15]);
     expect(azu?.cp).toBeLessThanOrEqual(1500);
   });
 
-  test("one owned Pokémon fills at most one slot", () => {
-    // A single Eevee can't become Umbreon AND Sylveon AND Espeon.
-    const t = bestTeam(ctx, ownedCandidates(ctx, [{ uid: "e", id: "eevee" }]))!;
+  test("two copies of the same species never share a team", () => {
+    const t = bestTeam(ctx, ownedCandidates(ctx, [{ uid: "1", id: "azumarill" }, { uid: "2", id: "azumarill" }]))!;
     expect(t.members).toHaveLength(1);
-    const two = bestTeam(ctx, ownedCandidates(ctx, [{ uid: "e1", id: "eevee" }, { uid: "e2", id: "eevee" }]))!;
-    expect(two.members).toHaveLength(2);
-    expect(new Set(two.members.map((m) => m.ownedUid)).size).toBe(2);
   });
 
   test("bad IVs lower the score", () => {

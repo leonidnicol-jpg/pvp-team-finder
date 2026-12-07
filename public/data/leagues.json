@@ -63,32 +63,14 @@
   ]
  },
  {
-  "key": "laic2027gbl-1500",
-  "cup": "laic2027gbl",
+  "key": "mountain-1500",
+  "cup": "mountain",
   "cp": 1500,
-  "title": "LAIC 2027 Cup (GBL)",
+  "title": "Mountain Cup",
   "group": "cup",
   "rules": [
    "Pokemon must be at or below 1,500 CP to enter.",
-   "Fire-, Dark-, Steel-, and Fairy-type Pokémon are not eligible.",
-   "Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.",
-   "Mega-Evolved Pokémon are not eligible for the GO Battle League version of this Cup. However, Mega-Evolved Pokémon will be eligible for the Pokémon Latin America International Championships 2026 in-person competition.",
-   "Prohibited Pokemon: Altaria, Annihilape, Araquanid, Chansey, Clodsire, Corsola (Galarian), Dusclops, Furret, Jellicent, Kingdra, Medicham, Oranguru, Snorlax, Wobbuffet, Mega Sableye."
-  ]
- },
- {
-  "key": "laic2027-1500",
-  "cup": "laic2027",
-  "cp": 1500,
-  "title": "LAIC 2027 Championship Series Cup",
-  "group": "cup",
-  "rules": [
-   "Pokemon must be at or below 1,500 CP to enter.",
-   "Allowed Types: All besides those explicitly prohibited.",
-   "Allowed Categories: Shadow Pokemon, Mega Evolution and Primal Reversion Pokemon. All Mega Evolution Pokémon are eligible even if they would otherwise be prohibited by a species, typing, or category.",
-   "Prohibited Types: Dark, Fairy, Fire, Steel.",
-   "Prohibited Categories: Legendary, Mythical, Ultra Beasts.",
-   "Prohibited Pokemon: Altaria, Annihilape, Araquanid, Chansey, Clodsire, Corsola (Galarian), Dusclops, Furret, Jellicent, Kingdra, Medicham, Oranguru, Snorlax, Wobbuffet, Mega Sableye."
+   "Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
   ]
  },
  {
@@ -130,18 +112,6 @@
   ]
  },
  {
-  "key": "trail-1500",
-  "cup": "trail",
-  "cp": 1500,
-  "title": "Devon Trail Cup",
-  "group": "cup",
-  "rules": [
-   "Pokémon must be at or below 1,500 CP.",
-   "Only these Pokémon are allowed: Aerodactyl, Aggron, Aipom, Annihilape, Araquanid, Arbok, Arcanine, Ariados, Aromatisse, Audino, Avalugg (Hisuian), Barraskewda, Beedrill, Bewear, Blastoise, Blaziken, Bombirdier, Bruxish, Centiskorch, Cetoddle, Charizard, Chesnaught, Clefable, Cofagrigus, Comfey, Corviknight, Cradily, Cresselia, Crobat, Croconaw, Dachsbun, Delphox, Deoxys (Defense), Dodrio, Doublade, Drapion, Drilbur (Shadow), Dubwool, Dudunsparce, Dunsparce, Electabuzz (Shadow), Electivire, Emboar, Excadrill, Farfetch'd, Feraligatr, Flamigo, Florges, Flygon, Forretress, Furfrou, Gallade, Galvantula, Garchomp, Gastrodon, Genesect, Gengar, Girafarig, Giratina (Altered) (Shadow), Gliscor, Golbat, Grafaiai, Greninja, Grimmsnarl, Gurdurr, Gyarados, Haunter, Hawlucha, Heatran (Shadow), Hippopotas, Hippowdon, Hitmonlee, Honchkrow, Houndoom, Houndstone, Hydreigon, Illumise, Incineroar, Jirachi, Kangaskhan, Kingambit, Klefki, Lickilicky, Lickitung, Lileep, Lokix, Lopunny, Lucario, Lugia, Magnemite, Magneton, Magnezone, Mamoswine, Mandibuzz, Maushold, Mawile, Melmetal, Mienfoo, Mienshao, Mightyena, Miltank, Misdreavus, Mismagius, Morgrem, Muk, Muk (Alolan), Munchlax, Nidoking, Nidoqueen, Nidorina, Oinkologne, Oinkologne (Female), Orthworm, Overqwil, Pawmot, Pawniard, Perrserker, Persian, Persian (Alolan), Pidgeot, Piloswine, Primarina, Probopass, Quaquaval, Qwilfish (Hisuian), Raichu, Raichu (Alolan), Rapidash, Rillaboom, Salamence, Salazzle, Samurott (Hisuian), Sawk, Shiinotic, Skarmory, Sliggoo, Slurpuff, Snorlax, Spidops, Swalot, Sylveon, Tapu Fini, Tauros (Aqua), Teddiursa, Throh, Togetic, Toxapex, Toxtricity, Tyranitar (Shadow), Umbreon, Ursaluna, Venomoth, Victreebel, Vigoroth, Volbeat, Wailmer, Wartortle, Weezing, Whimsicott, Wobbuffet, Wormadam (Sandy), Wormadam (Trash), Zapdos, Zapdos (Galarian), Zebstrika, Zeraora, Zoroark (Hisuian), Zweilous.",
-   "Not allowed: Mega Pokémon."
-  ]
- },
- {
   "key": "fable-1500",
   "cup": "fable",
   "cp": 1500,
@@ -167,7 +137,7 @@
    "Allowed types: Dark, Fairy, Flying, Ice, Normal, Water.",
    "Also allowed: Rillaboom, Clodsire, Dusclops, Swalot.",
    "Not allowed: Shadow, Mega Pokémon.",
-   "Banned Pokémon: Empoleon, Corviknight, Tinkaton, Tinkatuff, Mawile, Mimikyu, Cramorant, Carbink, Morpeko (Full Belly)."
+   "Banned Pokémon: Empoleon, Corviknight, Tinkaton, Tinkatuff, Mawile, Mimikyu, Cramorant, Carbink, Morpeko (Full Belly), Clefable, Lanturn, Skarmory, Pyukumuku, Sandslash (Alolan)."
   ]
  }
 ]

@@ -74,6 +74,30 @@
   ]
  },
  {
+  "key": "holiday-1500",
+  "cup": "holiday",
+  "cp": 1500,
+  "title": "Holiday Cup",
+  "group": "cup",
+  "rules": [
+   "Pokemon must be at or below 1,500 CP to enter.",
+   "Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+  ]
+ },
+ {
+  "key": "euic2027-1500",
+  "cup": "euic2027",
+  "cp": 1500,
+  "title": "EUIC 2027 Championship Series Cup",
+  "group": "cup",
+  "rules": [
+   "Pokemon must be at or below 1,500 CP to enter.",
+   "Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.",
+   "Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.",
+   "The following Pokémon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal"
+  ]
+ },
+ {
   "key": "spectral-1500",
   "cup": "spectral",
   "cp": 1500,
@@ -112,18 +136,14 @@
   ]
  },
  {
-  "key": "fable-1500",
-  "cup": "fable",
+  "key": "paw-1500",
+  "cup": "paw",
   "cp": 1500,
-  "title": "Devon Fable Cup",
+  "title": "Devon Paw Cup",
   "group": "cup",
   "rules": [
    "Pokémon must be at or below 1,500 CP.",
-   "Allowed types: Fairy, Ghost, Grass, Water.",
-   "Also allowed: Cetitan, Dustox, Flamigo, Glalie, Orbeetle, Piloswine, Qwilfish, Qwilfish (Hisuian), Venomoth.",
-   "Not allowed: Mega Pokémon.",
-   "Banned types: Dark, Fire, Flying, Poison, Steel.",
-   "Banned Pokémon: Abomasnow, Araquanid, Carbink, Clefable, Corsola (Galarian), Dusclops, Gourgeist (Average), Gourgeist (Large), Gourgeist (Small), Gourgeist (Super), Lanturn, Mimikyu, Ninetales (Alolan), Swadloon, Wigglytuff."
+   "Only these Pokémon are allowed: Arcanine, Arcanine (Hisuian), Boltund, Dachsbun, Delcatty, Delphox, Entei, Espeon, Flareon, Furfrou, Glaceon, Granbull, Houndoom, Houndstone, Incineroar, Jolteon, Leafeon, Liepard, Litleo, Luxray, Lycanroc (Dusk), Lycanroc (Midday), Lycanroc (Midnight), Mabosstiff, Manectric, Meowscarada, Meowstic (Male), Meowstic (Female), Mightyena, Perrserker, Persian, Persian (Alolan), Purugly, Pyroar, Skuntank, Slurpuff, Stoutland, Suicune, Sylveon, Umbreon, Vaporeon, Zangoose, Zeraora, Zoroark, Zoroark (Hisuian)."
   ]
  },
  {

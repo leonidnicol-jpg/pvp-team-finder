@@ -63,17 +63,6 @@
   ]
  },
  {
-  "key": "mountain-1500",
-  "cup": "mountain",
-  "cp": 1500,
-  "title": "Mountain Cup",
-  "group": "cup",
-  "rules": [
-   "Pokemon must be at or below 1,500 CP to enter.",
-   "Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
-  ]
- },
- {
   "key": "holiday-1500",
   "cup": "holiday",
   "cp": 1500,
